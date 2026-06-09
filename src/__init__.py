@@ -1,0 +1,2 @@
+"""TradeScope AI analytics package."""
+

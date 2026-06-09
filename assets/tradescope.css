@@ -1,0 +1,500 @@
+html, body, [class*="css"] {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#MainMenu,
+footer,
+header[data-testid="stHeader"],
+div[data-testid="stToolbar"],
+div[data-testid="stDecoration"],
+button[title="View fullscreen"] {
+  display: none !important;
+}
+
+.stApp {
+  background:
+    linear-gradient(rgba(190, 242, 100, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(190, 242, 100, 0.018) 1px, transparent 1px),
+    radial-gradient(circle at 12% -8%, rgba(192, 132, 252, 0.20), transparent 30%),
+    radial-gradient(circle at 90% 0%, rgba(94, 234, 169, 0.10), transparent 28%),
+    linear-gradient(145deg, #08050c 0%, #15081f 44%, #07130d 100%);
+  background-size: 100% 100%, 44px 44px, 100% 100%, 100% 100%, 100% 100%;
+  color: #f3f0ff;
+}
+
+section[data-testid="stSidebar"] {
+  display: none !important;
+}
+
+.block-container {
+  padding-top: 0.55rem;
+  padding-bottom: 3rem;
+  max-width: 1480px;
+}
+
+.identity-shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 72px;
+  padding: 0.78rem 0.9rem;
+  margin: 0.25rem 0 0.75rem 0;
+  border: 1px solid rgba(216, 180, 254, 0.22);
+  border-radius: 8px;
+  background: rgba(12, 6, 18, 0.78);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.24);
+}
+
+.logo-cluster {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.logo-mark {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 8px;
+  color: #120818;
+  background: linear-gradient(135deg, #bef264, #5eeaa9 48%, #c084fc);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  font-weight: 900;
+  box-shadow: 0 0 0 1px rgba(243, 240, 255, 0.22), 0 16px 36px rgba(94, 234, 169, 0.18);
+}
+
+.brand-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.85rem, 3vw, 3.1rem);
+  line-height: 0.94;
+  font-weight: 900;
+  letter-spacing: 0;
+  color: #fbf7ff;
+  white-space: nowrap;
+}
+
+.brand-title span {
+  font-style: italic;
+}
+
+.brand-title em {
+  margin-left: 0.34rem;
+  color: #bef264;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.42em;
+  font-style: normal;
+  font-weight: 900;
+  vertical-align: super;
+  letter-spacing: 0.08em;
+}
+
+.brand-subtitle {
+  color: #b9adc9;
+  font-size: 0.88rem;
+  margin-top: 0.35rem;
+}
+
+.identity-note,
+.inline-risk-note {
+  color: #d6c7e7;
+  border: 1px solid rgba(190, 242, 100, 0.24);
+  background: rgba(12, 22, 14, 0.50);
+  border-radius: 8px;
+  padding: 0.72rem 0.85rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.control-kicker {
+  color: #bef264;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  margin: 0.2rem 0 0.15rem 0;
+}
+
+.analyze-button-spacer {
+  height: 1.68rem;
+}
+
+div[data-testid="stForm"] {
+  padding: 0.2rem 0 0.8rem 0;
+  border-bottom: 1px solid rgba(216, 180, 254, 0.12);
+}
+
+div[data-testid="stTextInput"] input {
+  min-height: 66px;
+  font-size: clamp(1.25rem, 3vw, 1.72rem) !important;
+  line-height: 1.2 !important;
+  padding: 0.86rem 0.95rem !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.04em;
+  color: #fbf7ff !important;
+  background: linear-gradient(90deg, rgba(31, 15, 45, 0.95), rgba(8, 19, 13, 0.88)) !important;
+  border: 1px solid rgba(190, 242, 100, 0.34) !important;
+  box-shadow: inset 0 0 0 1px rgba(216, 180, 254, 0.08);
+}
+
+div[data-testid="stTextInput"] div[data-baseweb="input"] {
+  min-height: 66px;
+  align-items: center;
+}
+
+div[data-testid="stForm"] button[kind="primary"] {
+  min-height: 48px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: #16091f;
+  background: linear-gradient(135deg, #bef264, #5eeaa9) !important;
+  border: 1px solid rgba(190, 242, 100, 0.5) !important;
+  box-shadow: 0 12px 28px rgba(94, 234, 169, 0.10);
+}
+
+.expiry-note {
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+}
+
+.snapshot-title {
+  color: #fbf7ff;
+  font-size: 1.55rem;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.market-brief {
+  display: grid;
+  grid-template-columns: minmax(280px, 1.65fr) minmax(180px, 0.75fr) minmax(150px, 0.55fr) minmax(150px, 0.55fr);
+  gap: 0.8rem;
+  align-items: stretch;
+  margin: 0.9rem 0 0.8rem 0;
+}
+
+.market-brief-main,
+.market-brief-price,
+.brief-stat {
+  background: rgba(14, 8, 22, 0.82);
+  border: 1px solid rgba(216, 180, 254, 0.16);
+  border-radius: 8px;
+  padding: 0.9rem;
+}
+
+.market-brief-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brief-badges {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.resolution-line {
+  color: #bef264;
+  font-size: 0.8rem;
+  font-weight: 800;
+  margin-top: 0.45rem;
+}
+
+.brief-price {
+  color: #fbf7ff;
+  font-size: clamp(1.9rem, 3vw, 3.2rem);
+  font-weight: 900;
+  line-height: 1;
+  margin: 0.4rem 0 0.3rem 0;
+}
+
+.brief-stat-value {
+  color: #fbf7ff;
+  font-size: 1.25rem;
+  font-weight: 900;
+  margin-top: 0.42rem;
+}
+
+.snapshot-title span {
+  color: #bef264;
+  font-family: "SF Mono", "Roboto Mono", ui-monospace, monospace;
+  font-size: 0.75em;
+  margin-left: 0.3rem;
+}
+
+.status-pill, .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid rgba(216, 180, 254, 0.25);
+  background: rgba(21, 8, 31, 0.72);
+  border-radius: 999px;
+  padding: 0.34rem 0.62rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #f3f0ff;
+}
+
+.metric-card {
+  min-height: 96px;
+  background: rgba(14, 8, 22, 0.82);
+  border: 1px solid rgba(216, 180, 254, 0.17);
+  border-radius: 8px;
+  padding: 0.85rem 0.9rem;
+  box-shadow: none;
+}
+
+.metric-label {
+  color: #a99ab9;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 800;
+}
+
+.metric-value {
+  color: #fbf7ff;
+  font-size: 1.28rem;
+  font-weight: 850;
+  margin-top: 0.35rem;
+  overflow-wrap: anywhere;
+}
+
+.metric-note {
+  color: #b9adc9;
+  font-size: 0.78rem;
+  margin-top: 0.25rem;
+}
+
+.positive { color: #5eeaa9; }
+.negative { color: #fb7185; }
+.neutral { color: #f2c14e; }
+
+.section-title {
+  color: #fbf7ff;
+  font-size: 1.05rem;
+  font-weight: 900;
+  margin: 1.2rem 0 0.55rem 0;
+}
+
+.ai-panel {
+  background: rgba(14, 8, 22, 0.82);
+  border: 1px solid rgba(192, 132, 252, 0.28);
+  border-radius: 8px;
+  padding: 1rem 1.05rem;
+  color: #f0eaf8;
+  line-height: 1.55;
+}
+
+.warning-panel {
+  background: rgba(76, 5, 25, 0.34);
+  border: 1px solid rgba(251, 113, 133, 0.32);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+}
+
+.strategy-panel {
+  background: rgba(14, 8, 22, 0.82);
+  border: 1px solid rgba(216, 180, 254, 0.18);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.small-muted {
+  color: #a99ab9;
+  font-size: 0.82rem;
+}
+
+.divider {
+  height: 1px;
+  background: rgba(216, 180, 254, 0.16);
+  margin: 1rem 0;
+}
+
+div[data-testid="stMetric"] {
+  background: rgba(31, 15, 45, 0.62);
+  border: 1px solid rgba(216, 180, 254, 0.16);
+  border-radius: 8px;
+  padding: 0.75rem 0.85rem;
+}
+
+div[data-baseweb="input"],
+div[data-baseweb="select"] > div,
+div[data-baseweb="radio"] {
+  border-color: rgba(216, 180, 254, 0.22) !important;
+  background-color: rgba(18, 8, 24, 0.76) !important;
+  border-radius: 8px !important;
+}
+
+div[data-testid="stExpander"] {
+  border: 1px solid rgba(216, 180, 254, 0.16);
+  border-radius: 8px;
+  background: rgba(14, 8, 22, 0.44);
+}
+
+div[data-testid="stExpander"] summary {
+  color: #f3f0ff;
+  font-weight: 850;
+}
+
+label,
+div[data-testid="stSelectbox"] label,
+div[data-testid="stTextInput"] label,
+div[data-testid="stNumberInput"] label,
+div[data-testid="stSlider"] label {
+  color: #cab8df !important;
+  font-weight: 800 !important;
+}
+
+button[kind="primary"] {
+  border-radius: 8px;
+}
+
+a {
+  color: #bef264;
+}
+
+@media (max-width: 900px) {
+  .block-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .identity-shell,
+  .market-brief {
+    align-items: flex-start;
+    grid-template-columns: 1fr;
+  }
+
+  .identity-shell {
+    flex-direction: column;
+  }
+
+  .brand-title {
+    white-space: normal;
+    font-size: clamp(1.65rem, 8vw, 2rem);
+    line-height: 1.08;
+  }
+
+  .brand-title em {
+    vertical-align: baseline;
+    margin-left: 0.2rem;
+  }
+
+  .logo-mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .identity-note {
+    width: 100%;
+    font-size: 0.76rem;
+  }
+
+  div[data-testid="stTextInput"] input {
+    min-height: 60px;
+    font-size: clamp(1.08rem, 5.7vw, 1.38rem) !important;
+    line-height: 1.2 !important;
+    padding: 0.78rem 0.85rem !important;
+    letter-spacing: 0.02em;
+  }
+
+  div[data-testid="stTextInput"] div[data-baseweb="input"] {
+    min-height: 60px;
+  }
+
+  .brief-price {
+    font-size: 2.2rem;
+  }
+
+  .market-brief {
+    gap: 0.55rem;
+  }
+
+  .market-brief-main,
+  .market-brief-price,
+  .brief-stat,
+  .metric-card,
+  .ai-panel,
+  .strategy-panel {
+    padding: 0.78rem;
+  }
+
+  .metric-card {
+    min-height: auto;
+  }
+
+  .section-title {
+    margin-top: 1rem;
+  }
+
+  .badge {
+    font-size: 0.72rem;
+    padding: 0.3rem 0.5rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .block-container {
+    padding-left: 0.55rem;
+    padding-right: 0.55rem;
+  }
+
+  .identity-shell {
+    gap: 0.7rem;
+    min-height: auto;
+    padding: 0.68rem;
+    margin-top: 0.4rem;
+    overflow: visible;
+  }
+
+  .logo-cluster {
+    align-items: flex-start;
+    gap: 0.65rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.76rem;
+  }
+
+  .identity-note {
+    display: none;
+  }
+
+  .inline-risk-note {
+    padding: 0.62rem 0.68rem;
+  }
+
+  .analyze-button-spacer {
+    height: 0.2rem;
+  }
+
+  div[data-testid="stForm"] button[kind="primary"] {
+    min-height: 52px;
+  }
+
+  .snapshot-title {
+    font-size: 1.28rem;
+  }
+
+  .brief-price {
+    font-size: 2rem;
+  }
+
+  .brief-stat-value,
+  .metric-value {
+    font-size: 1.08rem;
+  }
+
+  .metric-label {
+    font-size: 0.66rem;
+  }
+}
